@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#f5f6fa;color:#222;line-height:1.5}
+header{background:#fff;border-bottom:1px solid #e1e4e8;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center}
+header h1{cursor:pointer;color:#4f46e5}
+nav button,nav a{margin-left:.5rem;background:none;border:none;color:#4f46e5;cursor:pointer;font-size:.95rem}
+nav .user{color:#555;margin-right:.5rem}
+main{max-width:800px;margin:2rem auto;padding:0 1rem}
+.card{background:#fff;padding:1.5rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.05);margin-bottom:1rem}
+.card h2{margin-bottom:.5rem;cursor:pointer}
+.card h2:hover{color:#4f46e5}
+.meta{color:#888;font-size:.85rem;margin-bottom:.75rem}
+input,textarea,button{font:inherit;padding:.6rem .8rem;border:1px solid #d1d5db;border-radius:6px;width:100%;margin-bottom:.75rem}
+textarea{min-height:140px;resize:vertical}
+button.primary{background:#4f46e5;color:#fff;border:none;cursor:pointer;width:auto;padding:.6rem 1.5rem}
+button.primary:hover{background:#4338ca}
+button.danger{background:#dc2626;color:#fff;border:none;cursor:pointer;width:auto;padding:.4rem 1rem;font-size:.85rem}
+button.link{background:none;color:#4f46e5;border:none;cursor:pointer;width:auto;padding:.4rem .8rem}
+.error{color:#dc2626;margin-bottom:.75rem}
+.comment{border-top:1px solid #eee;padding:.75rem 0}
+.comment .meta{margin-bottom:.25rem}
+.actions{display:flex;gap:.5rem;margin-top:.5rem}
+.content{white-space:pre-wrap}
